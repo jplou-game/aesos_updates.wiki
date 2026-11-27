@@ -4,7 +4,7 @@ So ! Here's an update.
 
 <table>
 <tr>
-<td align="center"><img width="50%" height="50%" alt="progress" src="https://github.com/user-attachments/assets/0dc67961-8b26-4857-b020-97dd46c2b3c9" /></td>
+<td align="center"><img width="75%%" height="75%" alt="progress" src="https://github.com/user-attachments/assets/0dc67961-8b26-4857-b020-97dd46c2b3c9" /></td>
 </tr>
 </table>
 
