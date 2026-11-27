@@ -17,7 +17,7 @@ And a boatload of bug fixes. 🙃
 - **New hull system:** hulls are built from shapes with cutouts and openings. Hull parts are sliced automatically, and the hull's data is computed asynchronously all while you're in the hull layer.
 - **Hull thickness:** you can change the thickness of all hull parts at once, lock the thickness of individual parts, and see hull stats. Hull parts' position can also be set precisely from the configuration panel.
 - **Moving components:** the positional grabbers can now detach and reattach ship elements seamlessly.
-- **Floating parts:** we improved the visibility and back-end management of floating parts in the DS.
+- **Floating parts:** we improved the visibility and back-end management of floating parts in the Design Screen.
 - **Log console:** a foldable console display lists the design actions you've taken.
 - **Systems panel update:** improved UIs for the systems (power, fuel, weapons, cockpit and stabilization) and contracts, added a search bar in the components catalog.
 - **Camera:** the camera zooms to fit a loaded ship, no size limit on the ship design.
@@ -40,15 +40,14 @@ And a boatload of bug fixes. 🙃
 ## Saving and profiles
 - **Several save profiles:** Manageable from the main menu.
 - **Reworked saving:** the game now saves at important points (when you do it manually, when you validate a contract, this kind of things).
-- **Design Autosave:** we added an autosave, no more "worked on this for 15 minutes and game crashed and it's gone" , *at least that's the goal*.
+- **Design Autosave:** we added an autosave, no more "worked on this for 15 minutes and game crashed and it's gone", *at least that's the goal*.
 
 ## Hangar and game flow
 - **Intradiegetic design table:** the design table is now part of the hangar.
-- **Fades between scenes:** level changes (free flight, contract tests, odd jobs, returning to the hangar) fade in and out. The background behind the Design Screen is blurred.
+- **Fades between scenes:** level changes (free flight, contract tests, odd jobs, returning to the hangar) fade in and out.
 - **Showroom stands:** holographic display stands show a saved ship with optional hologram effect, scale, and rotation.
 - **Ship printing machines:** "print" your design directly in the hangar/free flight scene to pilot or showcase them. 
 - **Hangar state saved:** the hangar's state is saved with your profile.
-
 
 <table>
 <tr>
@@ -80,7 +79,7 @@ And a boatload of bug fixes. 🙃
 - **Add stuff to do in the hangar/free flight scene**: "minigames" for your piloting skills, set personal records, etc.
 
 ## Experimental/Proof of Concept
-- **Infinite space exploration:** chunk-based position management. There definitely is something to do there, especially since if we use Godot as-is, the playable area limits are fairly small before we see floating-point rounding errors affecting graphics and gameplay. (being more than 4km away from the spawn can happen relatively easily event when you're only going at hundreds of km/h in an asteroid field).
+- **Infinite space exploration:** chunk-based position management. There definitely is something to do there, especially since due to native Godot (our game engine) limitations, the playable area limits are fairly small before we see floating-point rounding errors affecting graphics and gameplay. (being more than 4km away from the spawn can happen relatively easily even when you're only going at hundreds of km/h in an asteroid field).
 
 # Next in line
 
