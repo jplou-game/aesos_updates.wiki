@@ -10,16 +10,16 @@ So ! Here's an update.
 
 # Update: June to November 2026
 
-Since June, the work has focused on the design screen experience, saving the game state, and new ship systems, with several gameplay features added along the way.
+Since June, work was focused on the design screen experience, saving the game state, and new ship systems, with several gameplay features added along the way.
 And a boatload of bug fixes. 🙃
 
 ## Design Screen
 - **New hull system:** hulls are built from shapes with cutouts and openings. Hull parts are sliced automatically, and the hull's data is computed asynchronously all while you're in the hull layer.
-- **Hull thickness:** you can change the thickness of all hull parts at once, lock the thickness of individual parts, and see hull stats. Hull parts'position can also be set precisely from the configuration panel.
+- **Hull thickness:** you can change the thickness of all hull parts at once, lock the thickness of individual parts, and see hull stats. Hull parts' position can also be set precisely from the configuration panel.
 - **Moving components:** the positional grabbers can now detach and reattach ship elements seamlessly.
 - **Floating parts:** we improved the visibility and back-end management of floating parts in the DS.
 - **Log console:** a foldable console display lists the design actions you've taken.
-- **Systems panel update:** improved UIs for the systems (power, fuel, weapons, cockpit and stabilization) and contracts, added a search bar in the component catalog.
+- **Systems panel update:** improved UIs for the systems (power, fuel, weapons, cockpit and stabilization) and contracts, added a search bar in the components catalog.
 - **Camera:** the camera zooms to fit a loaded ship, no size limit on the ship design.
 
 <table>
