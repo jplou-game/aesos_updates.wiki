@@ -82,8 +82,8 @@ And a boatload of bug fixes. 🙃
 ## Experimental/Proof of Concept
 - **Infinite space exploration:** chunk-based position management. There definitely is something to do there, especially since if we use Godot as-is, the playable area limits are fairly small before we see floating-point rounding errors affecting graphics and gameplay. (being more than 4km away from the spawn can happen relatively easily event when you're only going at hundreds of km/h in an asteroid field).
 
-<table>
-<tr>
-<td align="center"><img width="100%" height="100%" alt="space" src="https://github.com/user-attachments/assets/e1c4d067-655b-4b64-81e9-1fb3f8b9a9b4" /></td>
-</tr>
+# Next in line
 
+1. Everything that's in active development.
+2. Use the playtest feature of Steam, and get people from our [Discord server](https://discord.com/invite/6vEUW6yqg5) on board for this.
+3. Lots of stuff, roadmap to be published.
