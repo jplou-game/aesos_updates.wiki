@@ -7,6 +7,7 @@ So ! Here's an update.
 <td align="center"><img width="50%" height="50%" alt="progress" src="https://github.com/user-attachments/assets/0dc67961-8b26-4857-b020-97dd46c2b3c9" /></td>
 </tr>
 </table>
+
 # Update: June to November 2026
 
 Since June, the work has focused on the design screen experience, saving the game state, and new ship systems, with several gameplay features added along the way.
