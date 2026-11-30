@@ -74,7 +74,8 @@ And a boatload of bug fixes. 🙃
 ## In active development
 - **Hangar as the main hub:** we're making the hangar scene (the free piloting scene) the real hub for the game: your ships, your designs, showroom stands, contracts, a full, extensive design rework.
 - **Advanced SAS:** a stabilization system with a hover mode in gravity areas.
-- **New hull elements:** cylinder, extrusions.
+- **New hull elements:** cylinder, extrusions, plaques.
+- **More flexible hull rotations:** better snapping, rotation gizmo, free rotation values.
 - **New hangar layout:** at block-out stage for now.
 - **Add stuff to do in the hangar/free flight scene**: "minigames" for your piloting skills, set personal records, etc.
 
@@ -85,4 +86,4 @@ And a boatload of bug fixes. 🙃
 
 1. Everything that's in active development.
 2. Use the playtest feature of Steam, and get people from our [Discord server](https://discord.com/invite/6vEUW6yqg5) on board for this.
-3. Lots of stuff, roadmap to be published.
+3. Publish short-to-mid-term roadmap.
